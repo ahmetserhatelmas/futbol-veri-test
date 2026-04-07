@@ -1,3 +1,11 @@
+# futbol-veri-test
+
+Next.js (App Router) ile [API-Football v3](https://www.api-football.com/) üzerinden fikstür, maç panosu, tahminler, maç öncesi / canlı oranlar ve ham JSON incelemesi.
+
+**Kurulum:** `.env.local.example` dosyasını `.env.local` olarak kopyalayın; [api-sports](https://dashboard.api-sports.io/) anahtarınızı `API_SPORTS_KEY` olarak girin.
+
+---
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
